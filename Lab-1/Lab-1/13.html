@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let a = parseInt(prompt("Enter number 1"));
+      let b = parseInt(prompt("Enter number 2"));
+
+      console.log("sum = " + numberoprection(a, b, sum));
+      console.log("different = " + numberoprection(a, b, different));
+
+      function numberoprection(a, b, callback) {
+        return callback(a, b);
+      }
+
+      function sum(a, b) {
+        return a + b;
+      }
+
+      function different(a, b) {
+        return a - b;
+      }
+    </script>
+  </body>
+</html>

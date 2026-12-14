@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="bg">Welcome to my Page!</h1>
+    <button onclick="changebg()">Click Me...</button>
+    <script>
+      function changebg() {
+        document.getElementById("bg").innerHTML = "Heading changed!";
+        document.body.style.backgroundColor = "blue";
+      }
+    </script>
+  </body>
+</html>

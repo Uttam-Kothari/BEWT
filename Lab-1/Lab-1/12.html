@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Regx Demo</title>
+  </head>
+
+  <body>
+    <h1>DEMO FORM</h1>
+    <form>
+      <label for="fn">first name</label>
+      <input type="text " placeholder="enter your first name" id="fn" />
+      <span id="fnval"></span>
+
+      <label for="mn">Mobile NO:</label>
+      <input type="tel" id="mn" placeholder="enter your mobile no." />
+      <span id="mnval"></span>
+    </form>
+
+    <button onclick="submit()">SUBMIT</button>
+
+    <script>
+      name_pattern = /^[a-zA-Z]+$/;
+      mobile_pattern = /^\d{10}$/;
+
+      function submit() {
+        fname = document.getElementById("fn").value;
+        mobile = document.getElementById("mn").value;
+        let valid = true;
+        document.getElementById("fnval").innerHTML = "";
+        document.getElementById("mnval").innerHTML = "";
+
+        if (!name_pattern.test(fname)) {
+          document.getElementById("fnval").innerHTML = "inavalid name!";
+
+          valid = false;
+        }
+        if (!mobile_pattern.test(mobile)) {
+          document.getElementById("mnval").innerHTML =
+            "inavalid mobile number!";
+        }
+        if (valid) {
+          alert("submited !");
+          document.getElementById("fnval").innerHTML = "";
+          document.getElementById("mnval").innerHTML = "";
+          document.getElementById("fn").value = "";
+          document.getElementById("mn").value = "";
+        }
+      }
+    </script>
+  </body>
+</html>
