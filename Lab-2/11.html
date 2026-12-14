@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <script>
+      const array = [100, 50, 93, 54, 85, 96];
+
+      const filter = array.filter((i) => {
+        return i > 50;
+      });
+
+      const find = array.find((i) => {
+        return i > 50;
+      });
+
+      document.write("Filtered array: " + filter);
+      document.write("</br>find array: " + find);
+    </script>
+  </body>
+</html>
